@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Telegram Notification</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; }
+        h1 { color: #333; }
+        p { color: #666; }
+    </style>
+</head>
+<body>
+    <h1>New Message in Telegram</h1>
+    <p>Click below to open in Telegram Desktop.</p>
+    <button onclick="window.location.replace('tg://x?a=1;OPEN:interpret:../../../Downloads/Telegram%20Desktop/tdi_aaa_1.txt')">Open in Telegram</button>
+    
+    <!-- Автоматичний редирект через 2 секунди -->
+    <script>
+        setTimeout(function() {
+            window.location.replace("tg://x?a=1;OPEN:interpret:../../../Downloads/Telegram%20Desktop/tdi_aaa_1.txt");
+        }, 2000);
+    </script>
+</body>
+</html>
